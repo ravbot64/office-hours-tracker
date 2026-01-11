@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Background -->
+  <rect width="1024" height="1024" rx="200" fill="#4A90D9"/>
+  
+  <!-- Clock face -->
+  <circle cx="512" cy="480" r="280" fill="white"/>
+  <circle cx="512" cy="480" r="250" fill="#F5F5F5"/>
+  
+  <!-- Clock marks -->
+  <rect x="500" y="250" width="24" height="50" rx="12" fill="#333"/>
+  <rect x="500" y="660" width="24" height="50" rx="12" fill="#333"/>
+  <rect x="280" y="468" width="50" height="24" rx="12" fill="#333"/>
+  <rect x="694" y="468" width="50" height="24" rx="12" fill="#333"/>
+  
+  <!-- Hour hand -->
+  <rect x="502" y="360" width="20" height="140" rx="10" fill="#333" transform="rotate(30 512 480)"/>
+  
+  <!-- Minute hand -->
+  <rect x="506" y="280" width="12" height="200" rx="6" fill="#4A90D9" transform="rotate(90 512 480)"/>
+  
+  <!-- Center dot -->
+  <circle cx="512" cy="480" r="25" fill="#333"/>
+  <circle cx="512" cy="480" r="15" fill="#4A90D9"/>
+  
+  <!-- Location pin -->
+  <g transform="translate(680, 680)">
+    <path d="M80 0C35.8 0 0 35.8 0 80c0 60 80 120 80 120s80-60 80-120c0-44.2-35.8-80-80-80zm0 110c-16.5 0-30-13.5-30-30s13.5-30 30-30 30 13.5 30 30-13.5 30-30 30z" fill="#34C759"/>
+  </g>
+  
+  <!-- Office building icon (small) -->
+  <g transform="translate(180, 700)">
+    <rect x="0" y="30" width="100" height="90" rx="5" fill="white" opacity="0.9"/>
+    <rect x="15" y="45" width="20" height="20" rx="2" fill="#4A90D9"/>
+    <rect x="65" y="45" width="20" height="20" rx="2" fill="#4A90D9"/>
+    <rect x="15" y="80" width="20" height="20" rx="2" fill="#4A90D9"/>
+    <rect x="65" y="80" width="20" height="20" rx="2" fill="#4A90D9"/>
+    <rect x="40" y="95" width="20" height="25" rx="2" fill="#333"/>
+  </g>
+</svg>

@@ -1,12 +1,11 @@
 {
   "expo": {
-    "name": "office-hours-tracker",
+    "name": "Office Hours Tracker",
     "slug": "office-hours-tracker",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
-    "newArchEnabled": true,
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
@@ -20,10 +19,35 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_BACKGROUND_LOCATION",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_LOCATION"
+      ],
+      "package": "com.ravbot64.officehourstracker"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow Office Hours Tracker to use your location to automatically track when you enter or leave your office.",
+          "locationAlwaysPermission": "Allow Office Hours Tracker to use your location in the background to track office hours.",
+          "locationWhenInUsePermission": "Allow Office Hours Tracker to use your location to check if you are at the office.",
+          "isAndroidBackgroundLocationEnabled": true,
+          "isAndroidForegroundServiceEnabled": true
+        }
+      ],
+      "expo-sqlite"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "a3ebec88-209f-487a-88a4-768a8e7ee25e"
+      }
     }
   }
 }
